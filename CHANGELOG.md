@@ -4,6 +4,13 @@ All notable changes to Panelize are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-02
+
+### Changed
+
+- The README and `panelize init-agents --help` now show how to set up Codex in VS Code or the CLI, GitHub Copilot, Claude Code, Cursor, and other agents. Flag behavior and generated instructions are unchanged.
+- CI now installs the packed npm artifact in a temporary project and verifies `init-agents --all`, the referenced docs, and safe reruns.
+
 ## [0.1.4] - 2026-10-22
 
 ### Added
@@ -67,7 +74,9 @@ First public release.
 - The library does not load font files and has no scheme toggle. The host owns both.
 - Next.js App Router needs the styled-components registry (see the README).
 
-[Unreleased]: https://github.com/jayzizzle/panelize/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/jayzizzle/panelize/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/jayzizzle/panelize/compare/v0.1.4...v0.1.5
+[0.1.4]: https://github.com/jayzizzle/panelize/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/jayzizzle/panelize/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/jayzizzle/panelize/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/jayzizzle/panelize/compare/v0.1.0...v0.1.1

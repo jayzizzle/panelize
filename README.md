@@ -66,6 +66,16 @@ npx panelize init-agents
 
 This adds a short Panelize section to `AGENTS.md`, a file most coding agents read. The section tells the agent to read `node_modules/panelize/llms.txt` and `docs/composition.md` before writing UI, so it stays current when you upgrade the package. If `AGENTS.md` already exists, your content is left alone and only the section between the `<!-- panelize:start -->` and `<!-- panelize:end -->` lines is added or updated. Commit the result. The docs the agent reads update with the package; re-run the command after an upgrade only to refresh the section itself (and add `--force` to refresh an edited `.cursor/rules/panelize.mdc`).
 
+Choose the option for your agent:
+
+| Agent                  | Setup                                                                                                                                              |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Codex (VS Code or CLI) | Use the default `AGENTS.md` (`npx panelize init-agents`).                                                                                          |
+| GitHub Copilot         | Add `--copilot`.                                                                                                                                   |
+| Claude Code            | Add `--claude`.                                                                                                                                    |
+| Cursor                 | Add `--cursor`.                                                                                                                                    |
+| Other agents           | Use `AGENTS.md` if supported, or paste the snippet from [`examples/AGENTS.md`](examples/AGENTS.md) into the agent's instructions or system prompt. |
+
 | Option      | Also writes                                                                                                                             |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | `--cursor`  | `.cursor/rules/panelize.mdc`, pulled in by the agent when the task is building or editing UI (`--force` overwrites a file that differs) |
