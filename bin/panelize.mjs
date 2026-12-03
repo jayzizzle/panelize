@@ -15,6 +15,14 @@ Run it from your project root (the folder with package.json).
 By default it writes a Panelize section into AGENTS.md. Existing content outside
 the section is never touched, and re-running updates only the section.
 
+Agent setup:
+  Codex (VS Code or CLI)  use the default AGENTS.md
+  GitHub Copilot          add --copilot
+  Claude Code             add --claude
+  Cursor                  add --cursor
+  Other agents            use AGENTS.md if supported, or paste the snippet from
+                          examples/AGENTS.md into the agent's instructions
+
 Options:
   --cursor    also write .cursor/rules/panelize.mdc
   --claude    also write CLAUDE.md (imports AGENTS.md)

@@ -23,5 +23,5 @@ jobs:
         run: |
           npm run llms-full
           git diff --exit-code llms-full.txt
-      - name: Tarball contents
-        run: npm pack --dry-run
+      - name: Packaged agent setup smoke test
+        run: node scripts/check-packed-init-agents.mjs
